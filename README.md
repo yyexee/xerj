@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://yyexee.github.io/xerj/"><img src="docs/assets/banner.svg" alt="xerj" width="100%"></a>
+  <a href="https://yyexee.github.io/xerj/"><img src="https://github.com/yyexee/xerj/raw/main/docs/assets/banner.svg" alt="xerj" width="100%"></a>
 </p>
 
 <p align="center"><a href="https://yyexee.github.io/xerj/"><b>⬆ Essential Tutorial Docs</b></a></p>
