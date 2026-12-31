@@ -11,7 +11,7 @@
 **Claude破甲 + GPT破甲 · Codex 破甲 · Cursor 破甲；自带 DSH runtime，下载即运行**
 
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![keyword](https://img.shields.io/badge/keyword-ai-pojia-7c3aed?style=flat-square)](https://github.com/yyexee/ai-pojia)
+[![keyword](https://img.shields.io/badge/keyword-ai--pojia-7c3aed?style=flat-square)](https://github.com/yyexee/ai-pojia)
 
 </div>
 
