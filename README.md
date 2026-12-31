@@ -1,45 +1,64 @@
 <p align="center">
-  <a href="https://yyexee.github.io/xerj/"><img src="https://github.com/yyexee/xerj/raw/main/docs/assets/banner.svg" alt="xerj" width="100%"></a>
+  <a href="https://yyexee.github.io/ai-pojia/"><img src="docs/assets/banner.svg" alt="AI破甲" width="100%"></a>
 </p>
 
-<p align="center"><a href="https://yyexee.github.io/xerj/"><b>⬆ Essential Tutorial Docs</b></a></p>
+<p align="center"><a href="https://yyexee.github.io/ai-pojia/"><b>⬆ 使用文档 · Docs</b></a></p>
 
 <div align="center">
 
-# xerj
+# ai-pojia — Claude & GPT 双破甲（3.16.3）
 
-**AI search engine and MCP server for agents — one Rust binary**
+**Claude破甲 + GPT破甲 · Codex 破甲 · Cursor 破甲；自带 DSH runtime，下载即运行**
 
-🔥 **The strongest xerj** — 100% self-tested · always-latest releases + free beta channel
-
-[![Version](https://img.shields.io/badge/version-v1.0.0-2f81f7?style=flat-square)](https://github.com/yyexee/xerj/releases)
-[![License](https://img.shields.io/badge/license-MIT-f59e0b?style=flat-square)](LICENSE)
-[![keyword](https://img.shields.io/badge/keyword-xerj-7c3aed?style=flat-square)](https://github.com/yyexee/xerj)
-[![Telegram](https://img.shields.io/badge/Telegram-DHSpojia-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/DHSpojia)
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![keyword](https://img.shields.io/badge/keyword-ai-pojia-7c3aed?style=flat-square)](https://github.com/yyexee/ai-pojia)
 
 </div>
 
 ---
 
-## What it is
+> 关键词：AI破甲 · ai-pojia
 
+## 简介
 
-Packaged as a self-contained Rust executable, xerj unites semantic web retrieval with a native Model Context Protocol endpoint tailored to autonomous LLM workflows. Local and cloud toolchains can dispatch concurrent discovery queries over low-latency stdio or HTTP transports, rank fresh source passages with structured metadata, and feed clean reference context into reasoning loops without external runtime dependencies.
+ai-pojia 是 **Claude 与 GPT 的双破甲客户端**（3.16.3）：Claude jailbreak + GPT jailbreak 两套，附带 Codex 破甲与 Cursor 破甲；自带 DSH runtime，下载即运行。仓库含 `clients/`、`packages/`、`scripts/` 与文档。
 
-## Quick start
+## 亮点
+
+- Claude / GPT 双破甲
+- Codex 破甲 + Cursor 破甲
+- 自带 DSH runtime · 下载即跑
+- clients/ · packages/ · scripts/
+
+## 快速开始
 
 ```bash
-git clone https://github.com/yyexee/xerj
-cd xerj
-python -m xerj index ./docs
+git clone https://github.com/yyexee/ai-pojia
+cd ai-pojia
+npm install
+npm run build
 ```
 
-## FAQ
+## 目录
 
-**What is xerj?** — AI search engine and MCP server for agents — one Rust binary
-**Is it self-hosted?** — Yes — it runs on your machine.
-**Is there a free beta?** — Yes — in the Telegram group.
+| 路径 | 作用 |
+|---|---|
+| `clients/` | 客户端 |
+| `packages/` | 内部包 |
+| `scripts/` | 构建脚本 |
+| `docs/` | 文档 |
 
-## License
+## 常见问题
 
-MIT
+**AI破甲 是什么？**
+
+Claude 与 GPT 双破甲客户端（含 Codex / Cursor）。
+
+**要装环境吗？**
+
+自带 DSH runtime，下载即运行。
+
+
+## 许可
+
+MIT，见 [LICENSE](LICENSE) 与 [NOTICE](NOTICE)。

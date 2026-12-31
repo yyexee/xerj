@@ -1,0 +1,47 @@
+{
+  "name": "ai-pojia",
+  "version": "3.16.3",
+  "private": true,
+  "description": "Claude 破甲 + GPT 破甲：内置 DSH 运行时与两个开源插件，三平台解压即用。",
+  "license": "MIT",
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:all": "node scripts/build.mjs --all",
+    "build:desktop-plugins": "node scripts/build-desktop-plugin-packs.mjs",
+    "test": "node --test packages/ai-pojia-v31/test/*.test.mjs",
+    "verify": "node scripts/verify.mjs",
+    "build:runtime": "node scripts/build-runtime.mjs --all",
+    "build:clients": "node scripts/build-client-packs.mjs",
+    "test:clients": "node scripts/test-clients.mjs && node scripts/test-client-installers.mjs",
+    "verify:clients": "node scripts/verify-client-packs.mjs",
+    "prepare:clients": "node scripts/prepare-client-plugins.mjs",
+    "trust:codex": "node scripts/compute-codex-trust.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yyexee/ai-pojia.git"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "jailbreak",
+    "claude",
+    "gpt",
+    "breaking-armor",
+    "prompt-injection",
+    "llm-security",
+    "ai-safety",
+    "red-team",
+    "pentest",
+    "reverse-engineering",
+    "codex",
+    "cursor"
+  ]
+}
